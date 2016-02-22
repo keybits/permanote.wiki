@@ -8,7 +8,7 @@ You can edit your notes using **Markdown**. The app uses [Python Markdown](http:
 
 **Syntax highlighting** is supported. Use fenced code blocks as [described here](https://pythonhosted.org/Markdown/extensions/fenced_code_blocks.html).
 
-**Image uploading** is supported via the juery inline-attachment plugin. You can either:
+**Image uploading** is supported via the jquery inline-attachment plugin. You can either:
 
 1. Copy and paste and image into the editor
 2. Drag and drop an image from your file manager
