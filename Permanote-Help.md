@@ -10,7 +10,7 @@ You can edit your notes using **Markdown**. The app uses [Python Markdown](http:
 
 **Image uploading** is supported via the jquery inline-attachment plugin. You can either:
 
-1. Copy and paste and image into the editor
+1. Copy and paste an image into the editor
 2. Drag and drop an image from your file manager
 
 **Embedding of rich media** (e.g. YouTube videos) is supported through [Micawber](https://github.com/coleifer/micawber). Simply paste in the link for the item you want and Micawber will embed and render the content within your note. Here's a list of [Micawber providers](https://github.com/coleifer/micawber/blob/764e7c9039e251e9700f44d607c89568b708c261/micawber/providers.py).
