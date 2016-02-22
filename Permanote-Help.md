@@ -19,8 +19,7 @@ You can edit your notes using **Markdown**. The app uses [Python Markdown](http:
 
 Permanote has a couple of keyboard shorcuts:
 
-ctrl + q = create a new note
-super (or windows key) + enter = submit note currently being edited
-
-(More shortcuts are planned)
+- ctrl + q = create a new note
+- super (or windows key) + enter = submit note currently being edited
+- (More shortcuts are planned)
 
